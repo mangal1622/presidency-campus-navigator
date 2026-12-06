@@ -97,6 +97,9 @@ function validateLocation(location) {
     );
 }
 
+// Export the Express app for Vercel
+module.exports = app;
+
 // --------------------------------------------------
 // VALHALLA WALKING ROUTE
 // --------------------------------------------------
@@ -313,6 +316,13 @@ app.post("/api/build-campus-graph", async (req, res) => {
         return res.status(400).json({
             error:
                 "Every campus location must have a unique ID."
+        });
+    }
+
+    if (process.env.VERCEL === "1") {
+        return res.status(403).json({
+            error: "Graph generation is disabled on Vercel. The campus graph is pre-generated and deployed with the function. Run graph generation locally during development.",
+            hint: "Use the local development server to generate the graph, then commit server/campus-graph.json to the repository."
         });
     }
 
@@ -760,19 +770,21 @@ app.get("/api/campus-graph", (req, res) => {
 });
 
 // --------------------------------------------------
-// START SERVER
+// START SERVER (local development only)
 // --------------------------------------------------
 
-app.listen(PORT, () => {
-    console.log(
-        `Campus Navigator server running on port ${PORT}`
-    );
+if (require.main === module) {
+    app.listen(PORT, () => {
+        console.log(
+            `Campus Navigator server running on port ${PORT}`
+        );
 
-    console.log(
-        "Routing engine: OpenStreetMap + Valhalla"
-    );
+        console.log(
+            "Routing engine: OpenStreetMap + Valhalla"
+        );
 
-    console.log(
-        "Routing mode: Pedestrian"
-    );
-});
+        console.log(
+            "Routing mode: Pedestrian"
+        );
+    });
+}
