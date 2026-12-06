@@ -1,0 +1,33 @@
+// Distances are from the project owner's supplied campus measurements.
+// Every edge is undirected. No missing road connections are inferred.
+export const campusEdges = [
+  ['Hostel Mess', 'Fountain', 150],
+  ['H Block', 'Fountain', 90],
+  ['Fountain', 'HR Block', 10],
+  ['HR Block', 'Library', 70],
+  ['Library', 'DSA', 450],
+  ['DSA', 'MBA/SOM Block', 70],
+  ['MBA/SOM Block', 'Auditorium', 60],
+  ['Auditorium', 'Hostel Mess', 170],
+  ['D Block', 'E Block', 50],
+  ['E Block', 'F Block', 50],
+  ['F Block', 'L Block', 30],
+  ['L Block', 'S Block', 100],
+  ['S Block', 'U Block', 10],
+  ['U Block', 'R Block', 80],
+  ['R Block', 'Q Block', 20],
+  ['Q Block', 'P Block', 30],
+  ['P Block', 'N Block', 10],
+  ['N Block', 'K Block', 30],
+  ['K Block', 'J Block', 15],
+  ['J Block', 'H Block', 40],
+  ['Main Gate', 'Gate 2', 240],
+  ['Main Gate', 'Student Parking', 210],
+  ['Main Gate', 'Bus Boarding Point', 240],
+  ['Gate 2', 'Bus Point 2', 70],
+  ['Gate 2', 'Hostel Mess', 290],
+  ['Bus Boarding Point', 'Football Court', 170],
+  ['Football Court', 'Basketball Court', 70],
+  ['Basketball Court', 'Fountain', 350],
+  ['Fountain', 'D Block', 110]
+]

@@ -1,0 +1,225 @@
+.leaflet-container {
+  font-family: inherit;
+  background: var(--surface-2);
+  z-index: 1;
+}
+
+.leaflet-pane {
+  z-index: 1;
+}
+
+.leaflet-tile-pane {
+  z-index: 1;
+}
+
+.leaflet-overlay-pane {
+  z-index: 2;
+}
+
+.leaflet-marker-pane {
+  z-index: 3;
+}
+
+.leaflet-popup-pane {
+  z-index: 4;
+}
+
+.leaflet-control-container {
+  z-index: 10;
+}
+
+.leaflet-control-layers {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  padding: 8px;
+}
+
+.leaflet-control-layers-expanded {
+  padding: 8px;
+}
+
+.leaflet-control-layers label {
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.leaflet-control-layers input {
+  margin-right: 8px;
+}
+
+.leaflet-control-attribution {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 4px 0 0 0;
+}
+
+.leaflet-popup-content-wrapper {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  color: var(--text);
+}
+
+.leaflet-popup-content {
+  margin: 8px 12px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.leaflet-popup-tip {
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.custom-campus-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.custom-campus-marker .marker-icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 9px;
+  font-weight: 700;
+  border: 2px solid white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.user-location-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gps-marker {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gps-marker-dot {
+  width: 18px;
+  height: 18px;
+  background: #2563EB;
+  border: 3px solid #FFFFFF;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  z-index: 2;
+}
+
+.gps-marker-pulse {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  background: rgba(37, 99, 235, 0.3);
+  border-radius: 50%;
+  animation: gpsPulse 2s ease-out infinite;
+  z-index: 1;
+}
+
+@keyframes gpsPulse {
+  0% {
+    transform: scale(0.5);
+    opacity: 0.6;
+  }
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+.accuracy-circle {
+  pointer-events: none;
+}
+
+.leaflet-container.dark {
+  background: var(--surface-2);
+}
+
+.dark .leaflet-control-layers {
+  background: var(--surface);
+  border-color: var(--line);
+}
+
+.dark .leaflet-popup-content-wrapper {
+  background: var(--surface);
+  border-color: var(--line);
+  color: var(--text);
+}
+
+.dark .leaflet-popup-tip {
+  background: var(--surface);
+  border-color: var(--line);
+}
+
+.dark .leaflet-control-attribution {
+  background: rgba(30, 30, 30, 0.9);
+  color: var(--muted);
+}
+
+.leaflet-container.dark {
+  background: var(--surface-2);
+}
+
+.dark .leaflet-control-layers {
+  background: var(--surface);
+  border-color: var(--line);
+}
+
+.dark .leaflet-popup-content-wrapper {
+  background: var(--surface);
+  border-color: var(--line);
+  color: var(--text);
+}
+
+.dark .leaflet-popup-tip {
+  background: var(--surface);
+  border-color: var(--line);
+}
+
+.dark .leaflet-control-attribution {
+  background: rgba(30, 30, 30, 0.9);
+  color: var(--muted);
+}
+
+.alternate-route-line {
+  z-index: 10;
+}
+
+.main-route-line {
+  z-index: 20;
+}
+
+.indoor-route-line {
+  z-index: 20;
+}
+
+.start-marker,
+.end-marker {
+  z-index: 30;
+}
+
+.user-location-marker {
+  z-index: 40;
+}
+
+.custom-campus-marker {
+  z-index: 5;
+}
+
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+}
