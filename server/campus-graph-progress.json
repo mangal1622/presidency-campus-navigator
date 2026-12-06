@@ -4,6 +4,13 @@
   "totalPossibleEdges": 1,
   "edges": [
     {
+      "from": "01",
+      "to": "02",
+      "distanceMeters": 420,
+      "durationSeconds": 293.298,
+      "shape": "qco}WktibxCfIi@rl@}DrUkBxOcAScCqHd@iF\\i@D}BeS{BjBmOlCcOkAy@aDoQhByT|BuLnA"
+    },
+    {
       "from": "11",
       "to": "13",
       "distanceMeters": 30,
@@ -44,13 +51,6 @@
       "distanceMeters": 80,
       "shape": null,
       "source": "manually-verified-indoor"
-    },
-    {
-      "from": "01",
-      "to": "02",
-      "distanceMeters": 420,
-      "durationSeconds": 293.298,
-      "shape": "qco}WktibxCfIi@rl@}DrUkBxOcAScCqHd@iF\\i@D}BeS{BjBmOlCcOkAy@aDoQhByT|BuLnA"
     }
   ],
   "failedPairs": []

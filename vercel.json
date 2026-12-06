@@ -1,10 +1,9 @@
-
 {
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "framework": "vite",
   "functions": {
-    "api/index.js": {
+    "api/[...path].cjs": {
       "maxDuration": 30,
       "includeFiles": "server/*.json"
     }
