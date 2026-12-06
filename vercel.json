@@ -5,10 +5,7 @@
   "functions": {
     "api/index.cjs": {
       "maxDuration": 30,
-      "includeFiles": [
-        "server/campus-graph.json",
-        "server/campus-graph-progress.json"
-      ]
+      "includeFiles": "server/*.json"
     }
   },
   "routes": [
