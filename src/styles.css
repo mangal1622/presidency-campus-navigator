@@ -803,7 +803,7 @@
 ========================================== */
 .dsa-lab-container{width:100%}
 .dsa-desktop{padding:24px 32px}
-.dsa-mobile{padding:16px 16px 90px}
+.dsa-mobile{flex:1;overflow-y:auto;padding:16px 16px 90px}
 
 /* Desktop DSA Lab - Multi-column layout for panels */
 @media(min-width:1051px){
