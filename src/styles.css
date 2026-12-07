@@ -1138,3 +1138,14 @@
   }
 
 }
+
+/* Settings page: space below the final panel */
+@media (max-width: 760px) {
+  .settings-mobile-content {
+    padding-bottom: 150px;
+  }
+
+  .settings-mobile .panel:last-child {
+    margin-bottom: 28px;
+  }
+}
