@@ -1108,3 +1108,33 @@
     box-sizing: border-box;
   }
 }
+
+
+/* ==========================================
+   FIX: DSA LAB MOBILE SCROLLING
+========================================== */
+
+@media (max-width: 760px) {
+
+  .dsa-lab-container {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .dsa-mobile {
+    display: block;
+    flex: 1;
+    min-height: 0;
+    height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-y: contain;
+    padding: 16px 16px 110px;
+  }
+
+}
